@@ -2,7 +2,7 @@ BSPTCL — Web-Based Grievance Redressal & Monitoring Portal
 
 A full-stack Grievance Redressal and SLA Monitoring Portal built for Bihar State Power Transmission Company Limited (BSPTCL), a subsidiary of Bihar State Power (Holding) Company Limited (BSPHCL). The portal streamlines complaint registration, real-time status tracking, zone-scoped officer redressal, and automated SLA escalation across BSPTCL's 5 Transmission Zones (Patna, Muzaffarpur, Bhagalpur, Gaya, and Dehri-on-Sone).
 
-Live Demo: https://bsptcl-grievance-portal.vercel.app/
+Live Demo: only Resume clickable 
 
 Key Features
 
