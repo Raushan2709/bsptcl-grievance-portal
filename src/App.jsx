@@ -94,6 +94,23 @@ function isSlaBreached(g) {
 }
 
 export default function App() {
+  export default function App() {
+  const RESUME_ACCESS_KEY = "raushan-bsptcl-2026";
+  const [hasAccess, setHasAccess] = useState(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("access") === RESUME_ACCESS_KEY) {
+        sessionStorage.setItem("bsptcl_resume_access", "granted");
+        window.history.replaceState({}, "", window.location.pathname);
+        return true;
+      }
+      return sessionStorage.getItem("bsptcl_resume_access") === "granted";
+    } catch {
+      return false;
+    }
+  });
+
+  const [meta, setMeta] = useState(null);
   const [meta, setMeta] = useState(null);
   const [stats, setStats] = useState(null);
   const [grievances, setGrievances] = useState([]);
@@ -385,7 +402,25 @@ export default function App() {
     setTimeout(() => setCopiedId(false), 2000);
   };
 
+
   const t = LABELS[lang];
+
+  if (!hasAccess) {
+    return (
+      <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center p-6 text-center">
+        <div className="max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-8 space-y-3 shadow-xl">
+          <Lock className="w-10 h-10 text-amber-400 mx-auto" />
+          <h1 className="text-xl font-bold">Private Portfolio Demo</h1>
+          <p className="text-sm text-slate-400">
+            This BSPTCL Grievance Portal preview is restricted to reviewers opening the link directly from Raushan Kumar&apos;s resume.
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">  
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
