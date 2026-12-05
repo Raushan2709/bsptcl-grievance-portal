@@ -94,7 +94,6 @@ function isSlaBreached(g) {
 }
 
 export default function App() {
-  export default function App() {
   const RESUME_ACCESS_KEY = "raushan-bsptcl-2026";
   const [hasAccess, setHasAccess] = useState(() => {
     try {
