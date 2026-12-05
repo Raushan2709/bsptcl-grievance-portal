@@ -110,7 +110,6 @@ export default function App() {
   });
 
   const [meta, setMeta] = useState(null);
-  const [meta, setMeta] = useState(null);
   const [stats, setStats] = useState(null);
   const [grievances, setGrievances] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -401,7 +400,6 @@ export default function App() {
     setTimeout(() => setCopiedId(false), 2000);
   };
 
-
   const t = LABELS[lang];
 
   if (!hasAccess) {
@@ -417,9 +415,6 @@ export default function App() {
       </div>
     );
   }
-
-  return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">  
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
